@@ -1,0 +1,13 @@
+{
+  "name": "portfolio-timeline",
+  "version": "1.0.0",
+  "description": "Public demo portfolio · Timeline view",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8767",
+    "preview": "python3 -m http.server 8767"
+  },
+  "keywords": ["portfolio", "design", "demo", "Timeline"],
+  "author": "demo",
+  "license": "UNLICENSED"
+}
